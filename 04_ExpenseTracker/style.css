@@ -1,0 +1,136 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+/* Main Container */
+.container {
+  background-color: #1f1f1f;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Header */
+.container h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #ffffff;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input {
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #2b2b2b;
+  color: #fff;
+  outline: none;
+  transition: background-color 0.3s;
+}
+
+form input:focus {
+  background-color: #3a3a3a;
+}
+
+form button {
+  padding: 12px;
+  background-color: #4caf50;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+form button:hover {
+  background-color: #43a047;
+  transform: scale(1.02);
+}
+
+/* Expense List */
+h2 {
+  margin-top: 30px;
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+#expense-list {
+  list-style: none;
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#expense-list li {
+  background-color: #2c2c2c;
+  padding: 14px 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#expense-list li:hover {
+  background-color: #3a3a3a;
+  transform: translateY(-2px);
+}
+
+#expense-list li button {
+  background-color: #e53935;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+#expense-list li button:hover {
+  background-color: #c62828;
+}
+
+/* Total Section */
+#total {
+  margin-top: 20px;
+  background-color: #222;
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ffffff;
+  font-weight: bold;
+  box-shadow: inset 0 0 5px rgba(255, 255, 255, 0.05);
+}
+
+#total-amount {
+  color: #4caf50;
+}

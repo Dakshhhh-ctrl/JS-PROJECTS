@@ -1,0 +1,145 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body styling */
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+/* Container box */
+.container {
+  background-color: #1e1e1e;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Main title */
+.container h1 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+/* Question styling */
+#question-text {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+/* Choice list */
+#choices-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Each choice item */
+#choices-list li {
+  background-color: #2c2c2c;
+  padding: 14px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  user-select: none;
+}
+
+#choices-list li:hover {
+  background-color: #3a3a3a;
+  transform: scale(1.02);
+}
+
+/* Feedback styles */
+.correct {
+  background-color: #4caf50 !important;
+  color: white;
+}
+
+.wrong {
+  background-color: #e53935 !important;
+  color: white;
+}
+
+.selected {
+  border: 2px solid #ffffffaa;
+  background-color: #37474f;
+}
+
+.disabled {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+/* Button styles */
+button {
+  padding: 12px 20px;
+  background-color: #4caf50;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #43a047;
+  transform: scale(1.05);
+}
+
+button:disabled {
+  background-color: #888;
+  cursor: not-allowed;
+}
+
+/* Result display */
+#score {
+  font-size: 1.4rem;
+  margin: 10px 0;
+  text-align: center;
+}
+
+/* Feedback text */
+#feedback {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Hide/show */
+.hidden {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .container {
+    padding: 20px;
+  }
+
+  #choices-list li {
+    font-size: 1rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}
